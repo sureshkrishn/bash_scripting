@@ -2,14 +2,14 @@
 # Reads database names from D:\db.txt and backs them up to D:\mysql_backups
 
 # --- Configuration ---
-$mysqlBinPath = "C:\Program Files\MySQL\MySQL Server 5.6\bin"   # or MySQL path, e.g. C:\Program Files\MySQL\MySQL Server 8.0\bin
+$mysqlBinPath = "C:\Program Files\MariaDB 10.11\bin"   # or MySQL path, e.g. C:\Program Files\MySQL\MySQL Server 8.0\bin
 $backupDir = "D:\mysql_backups"
 $copyDir = "Y:\mysql"
 $dbListFile = "D:\db.txt"
 
 # MySQL credentials
 $dbUser = "admin"
-$dbPassword = "pleskeu2_873"
+$dbPassword = "JFNVXkJUvaaWF4MDL3Fc"
 $dbHost = "localhost"
 
 # --- Create backup directory if it doesn't exist ---
