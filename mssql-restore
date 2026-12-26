@@ -1,14 +1,11 @@
-$source = "Y:\mssql-dbs"
-$destination = "D:\sql-bak"
-
-Copy-Item -Path "$source\*" -Destination $destination -Recurse -Force
+robocopy "Y:\mssql-dbs" "D:\sql-bak" /E /COPY:DAT /DCOPY:T
 
 # Set variables
 $backupFolder = "D:\sql-bak"
 $databaseListFile = "D:\ms-db.txt"
-$newDataFolder = 'D:\Program Files (x86)\Plesk\Databases\MSSQL\MSSQL16.MSSQLSERVER2022\MSSQL\DATA'
-$newLogFolder = 'D:\Program Files (x86)\Plesk\Databases\MSSQL\MSSQL16.MSSQLSERVER2022\MSSQL\DATA'
-$serverInstance = "PLESK9800\MSSQLSERVER2022"
+$newDataFolder = 'D:\Program Files (x86)\Plesk\Databases\MSSQL\MSSQL17.MSSQLSERVER2025\MSSQL\DATA'
+$newLogFolder = 'D:\Program Files (x86)\Plesk\Databases\MSSQL\MSSQL17.MSSQLSERVER2025\MSSQL\DATA'
+$serverInstance = "PLESK10200\MSSQLSERVER2025"
 
 # Load SMO Assemblies
 Add-Type -AssemblyName "Microsoft.SqlServer.Smo" 
