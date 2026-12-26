@@ -2,7 +2,7 @@
 $dbList = "D:\mssql.txt"
 
 # SQL Server instance name
-$instance = ".\MSSQLSERVER2012"   # change if needed, e.g. "SERVERNAME\SQLEXPRESS"
+$instance = ".\MSSQLSERVER2022"   # change if needed, e.g. "SERVERNAME\SQLEXPRESS"
 
 # Backup folder
 $backupPath = "D:\mssql-dbs"
