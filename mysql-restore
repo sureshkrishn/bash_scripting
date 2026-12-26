@@ -1,5 +1,7 @@
+robocopy "Y:\mysql_backups" "D:\mysql" /E /COPY:DAT /DCOPY:T
+
 # MariaDB client path
-$mariadbExe = "C:\Program Files\MariaDB 11.8\bin\mysql.exe"
+$mariadbExe = "C:\Program Files\MariaDB 12.3\bin\mysql.exe"
 
 # MySQL credentials
 $user = "admin"
